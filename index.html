@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Sana Bir Sorum Var ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    img {
+      width: 220px;
+      margin-top: 60px;
+      border-radius: 12px;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 15px;
+      border: none;
+      margin: 15px;
+      cursor: pointer;
+    }
+
+    .good {
+      background: pink;
+    }
+
+    .bad {
+      background: gray;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2 id="text">Sana küçük bir sürprizim var ❤️</h2>
+
+  <img id="char" src="normal.png">
+
+  <br>
+
+  <button class="bad" onclick="bad()">Trip 😠</button>
+  <button class="good" onclick="good()">Çiçek 🌹</button>
+
+  <div id="yesArea" style="display:none;">
+    <br>
+    <button class="good" onclick="yes()">Evet ❤️</button>
+  </div>
+
+  <!-- MÜZİK (ÇİÇEK'E BASINCA BAŞLAR) -->
+  <audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    function bad() {
+      document.getElementById("text").innerText =
+        "Beni böyle bırakmazsın diye düşünmüştüm 😔";
+    }
+
+    function good() {
+      document.getElementById("char").src = "mutlu.png";
+      document.getElementById("text").innerText =
+        "Seni İlk Günden Beri Çok Seviyorum AŞIĞIM SANA ❤️ Barışalım mı?";
+      document.getElementById("yesArea").style.display = "block";
+      document.getElementById("music").play();
+    }
+
+    function yes() {
+      window.location.href =
+        "https://wa.me/905326790630?text=Seni%20Çok%20Seviyorum";
+    }
+  </script>
+
+</body>
+</html>
